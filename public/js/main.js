@@ -118,8 +118,7 @@ if (form) {
       msg ? `Message: ${msg}` : '',
     ].filter(Boolean).join('\n');
 
-    // NOTE: Replace 91XXXXXXXXXX with actual WhatsApp number (no spaces/dashes)
-    const waUrl = `https://wa.me/91XXXXXXXXXX?text=${encodeURIComponent(parts)}`;
+    const waUrl = `https://wa.me/919175623369?text=${encodeURIComponent(parts)}`;
     window.open(waUrl, '_blank', 'noopener');
 
     const btn = document.getElementById('cfSubmit');
